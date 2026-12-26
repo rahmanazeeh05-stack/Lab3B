@@ -1,0 +1,9 @@
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Jupyter generated checkpoints
+.ipynb_checkpoints/
+
+# Local copy of the assignment handout
+/Lab 3-B.pdf
